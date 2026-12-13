@@ -125,3 +125,7 @@ Três relatórios recebidos (A/B/C). C: Apktool CLI versão, desmontagem e remon
 ## Revisão D — compilação e assinatura concluídas
 
 RELATORIO_DIFICIL_REV_D.json confirma estado candidato_assinado, etapa concluido. SHA256 APK assinado 059d2d217315472a06f0a26cce7aebe96b11eed61e2617c601308e6980d4607a, certificado original ecf8e2d03d6021d43360e782a6e293791d2778b299cdfbcb43a30228ba99c6b5. DEX idêntico ao resultado validado da revisão C (82132924374ee914c38145700d9eaa9c087295b45190a19816277e33065a55bf). Quatro entradas autorizadas, empacotamento e validação estática concluídos conforme relatório. Liberado somente para homologação Android, com backup de save, Mason Visual de recuperação, instalação ADB -r e conferência de hash instalado. Não presumir funcionamento dinâmico, equivalência entre dificuldades ou correção visual confirmada antes do teste. Covil independente; ampliação econômica e gráfica ainda pendentes.
+
+## Revisão D — homologação inicial Android
+
+Mantenedor confirma abertura do jogo e mudança visível do banner. Inicialização e atualização visual do banner aprovadas por relato; remoção completa das bordas, hash instalado, carregamento de save, combate, loot, transições, exclusividade do modo Difícil e equivalência dos demais modos ainda não confirmados. Manter Mason Visual para recuperação. Não ampliar patch DEX antes de validar carregamento de save e combate/loot; auditorias de economia, recipientes e gráficos podem prosseguir independentemente.
