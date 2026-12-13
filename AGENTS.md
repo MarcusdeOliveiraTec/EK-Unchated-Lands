@@ -8,3 +8,5 @@
 - Separar ideias de decisões aprovadas; não anunciar funcionalidade sem implementação e validação.
 - Android: validar abertura, novo personagem, importação de save e missões protegidas. Assinatura local; não solicitar segredo.
 - Preferir patches reproduzíveis, mudanças pequenas e testes estáticos antes de homologação física.
+
+- Aplicar obrigatoriamente [diretrizes permanentes de integração e autoria](docs/DIRETRIZES_INTEGRACAO.md) antes de importar conteúdo, especialmente mapas, criaturas, facções e encontros. Não empilhar inimigos ou fundir tabelas automaticamente.
