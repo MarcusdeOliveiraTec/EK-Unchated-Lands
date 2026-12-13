@@ -11,7 +11,7 @@ Expansão territorial, missões, economia, exploração, progressão, ambientaç
 - [Alpha 0.2: recompensas, nome Android e recursos opcionais ENB](docs/ALPHA_0_2.md)
 - [Atualizador cumulativo 0.2](scripts/Atualizar_UNCHATED_ALPHA_0_2.py)
 
-Duas compilações locais passaram na validação estática. Assinatura e homologação física 0.2 pendentes. Alpha 0.1b permanece a referência com inicialização Android confirmada.
+Duas compilações locais passaram na validação estática. Variante básica 0.2 instalada e aberta normalmente no Android em 13/12/2026; homologação funcional completa e variante ENB pendentes. Alpha 0.1b permanece disponível como referência de recuperação.
 
 ## Compilação anterior — Alpha 0.1b
 
