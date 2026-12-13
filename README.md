@@ -1,6 +1,6 @@
 # Exiled Kingdoms: Unchated Lands
 
-Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvimento experimental. Base: Reforged PT-BR REV10.4. A Alpha 0.1b incorpora a identidade visual aprovada e as alterações de dados da 0.1; compilação e validação estática concluídas, assinatura local e teste físico pendentes. Não há APK publicado.
+Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvimento experimental. Base: Reforged PT-BR REV10.4. A Alpha 0.1b incorpora a identidade visual aprovada e as alterações de dados da 0.1; compilação e validação estática concluídas, instalação, abertura e acesso ao jogo confirmados no Android em 13/12/2026; homologação funcional completa pendente. Não há APK publicado.
 
 ## Objetivos
 
