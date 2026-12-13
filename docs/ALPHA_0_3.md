@@ -19,3 +19,7 @@ Diferença exata de seis tabelas em relação à variante 0.2 ENB: bestiary (2 l
 ## Instalação
 
 Pacote local de entrega inclui scripts cumulativos, arte aprovada, relatórios e instruções. Usar REV10.4 original e EK_ENB_eng.apk verificado, assinatura compatível local, backup do save e APK 0.2. Não desinstalar. Package ID continua net.ralexander.reforged. Homologar abertura, save, nomes, sprites, sons e encontros. Créditos aos autores originais; adaptação e curadoria pelo mantenedor.
+
+## Homologação inicial Android — 13/12/2026
+
+O mantenedor confirmou a compilação e assinatura locais, a instalação e abertura normal da Alpha 0.3. Adotar como referência de inicialização funcional; manter 0.2 como recuperação. Não equivale à homologação completa de saves, missões, loot, sprites, sons ou encontros. APK ENB recuperado da lixeira pelo mantenedor. A falha anterior ocorreu por argumento ENB vazio, antes da compilação.
