@@ -6,12 +6,17 @@ Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvi
 
 Expansão territorial, missões, economia, exploração, progressão, ambientação e identidade visual própria, preservando compatibilidade de saves quando comprovada por testes.
 
+## Em desenvolvimento — Alpha 0.4
+
+- [Auditoria territorial e de encontros](docs/ALPHA_0_4_AUDITORIA.md)
+- Nenhum APK 0.4 compilado; integração condicionada à análise detalhada dos recursos locais.
+
 ## Compilação experimental atual — Alpha 0.3
 
 - [Alpha 0.3: integração ENB e adaptação cultural](docs/ALPHA_0_3.md)
 - [Atualizador cumulativo 0.3](scripts/Atualizar_UNCHATED_ALPHA_0_3.py)
 
-Compilação e validação estática aprovadas; assinatura local e teste físico pendentes. Alpha 0.2 básica permanece a referência funcional.
+Compilação, assinatura local, instalação e abertura normal confirmadas pelo mantenedor em 13/12/2026. Alpha 0.3 é a referência de inicialização funcional; homologação completa pendente. Preservar Alpha 0.2 para recuperação.
 
 ## Compilação anterior — Alpha 0.2
 
@@ -39,4 +44,4 @@ Duas compilações locais passaram na validação estática. Variante básica 0.
 
 ## Créditos e direitos
 
-Projeto não oficial. Exiled Kingdoms e recursos de terceiros pertencem aos respectivos titulares. Reforged: Rodrigo Alexander. ENB Mod+: referência para auditoria, não integração aprovada. Nenhum binário ou recurso de terceiros será redistribuído sem autorização.
+Projeto não oficial. Exiled Kingdoms e recursos de terceiros pertencem aos respectivos titulares. Reforged: Rodrigo Alexander. ENB Mod+: integração seletiva de 15 recursos na Alpha 0.3, a partir de cópia local autorizada segundo o mantenedor. Nenhum binário ou recurso de terceiros será redistribuído sem autorização.
