@@ -6,7 +6,14 @@ Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvi
 
 Expansão territorial, missões, economia, exploração, progressão, ambientação e identidade visual própria, preservando compatibilidade de saves quando comprovada por testes.
 
-## Compilação experimental atual — Alpha 0.2
+## Compilação experimental atual — Alpha 0.3
+
+- [Alpha 0.3: integração ENB e adaptação cultural](docs/ALPHA_0_3.md)
+- [Atualizador cumulativo 0.3](scripts/Atualizar_UNCHATED_ALPHA_0_3.py)
+
+Compilação e validação estática aprovadas; assinatura local e teste físico pendentes. Alpha 0.2 básica permanece a referência funcional.
+
+## Compilação anterior — Alpha 0.2
 
 - [Alpha 0.2: recompensas, nome Android e recursos opcionais ENB](docs/ALPHA_0_2.md)
 - [Atualizador cumulativo 0.2](scripts/Atualizar_UNCHATED_ALPHA_0_2.py)
