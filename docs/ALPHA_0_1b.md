@@ -36,3 +36,7 @@ Diferenças binárias ou caminhos ausentes não significam necessariamente novid
 
 ## Instalação e validação
 Usar o atualizador 0.1b com script 0.1 e pasta arte contendo as quatro imagens adaptadas (fornecidas separadamente no pacote privado de entrega). O repositório contém somente scripts e documentação; não contém as imagens binárias nem APK. Python sem Pillow necessário no telefone. Assinatura local com certificado da REV10.4 e verificação apksigner. Validar abertura, ícone, menu, carregamento de save e gameplay anterior. Não declarar compatibilidade até teste.
+
+## Homologação inicial Android — 13/12/2026
+
+O mantenedor confirmou instalação bem-sucedida, abertura normal e acesso ao jogo dentro de uma tumba. A aprovação limita-se à instalação, inicialização e acesso ao gameplay. Não houve ainda verificação geral da identidade visual, NPCs, recompensas, comércio ou compatibilidade completa de saves. Alpha 0.1b passa a ser a referência de desenvolvimento com inicialização validada; preservar a base e os backups. Nenhuma regressão reportada neste teste inicial.
