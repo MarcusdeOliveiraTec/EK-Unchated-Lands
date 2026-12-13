@@ -34,3 +34,9 @@ CRC, entradas únicas, diferenças exatas e conteúdo dos arquivos aprovados em 
 ## Homologação
 
 Backup EK.bak; assinatura local compatível via apksigner; abrir e carregar save, confirmar rótulo e ícone, testar mapas recém-gerados (recipientes já saqueados podem preservar estado), missões, comércio, animações e áudio. Não desinstalar nem limpar dados. Manter APK assinado 0.1b para recuperação. Nome de pacote independente, expansão de mundo, correções temáticas restantes e economia avançada continuam pendentes. Nenhuma alteração no Reforged.
+
+## Homologação inicial Android — 13/12/2026
+
+Mantenedor confirmou instalação e abertura normais da variante básica (35 arquivos alterados, ENB: 0). Log Termux confirma 1345 recipientes, 943 → 958 com recompensa configurada entre os 982 com tabela, 363 com conteúdo fixo e 39 → 24 sem recompensa incondicional. Atualizador concluiu; avisos Java sobre acesso nativo não impediram assinatura/instalação. Homologação funcional completa pendente; variante ENB ainda não testada fisicamente.
+
+O mantenedor declarou possuir autorização de uso dos recursos ENB. Direção de distribuição: mod próprio com conteúdo editado, identidade Unchated Lands e créditos aos autores; não distribuir ENB original isoladamente. O alcance documental das permissões de redistribuição do jogo base e demais recursos não foi verificado independentemente.
