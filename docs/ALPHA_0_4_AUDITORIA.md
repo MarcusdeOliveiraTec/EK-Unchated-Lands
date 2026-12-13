@@ -161,3 +161,7 @@ Mantenedor enviou zipapp F e APKs assinado/sem assinatura. Zipapp SHA256 b6fb25e
 ## Revisão F — instalação Android confirmada
 
 Mantenedor confirmou adb install -r de UNCHATED_ALPHA_0_4_DIFICIL_F/Unchated_Lands_0_4_DIFICIL_F_assinado.apk com Success. Inicialização, hash instalado, save e homologação funcional ainda pendentes. Preservar E para recuperação. Próxima frente proposta: ampliar dificuldade de criaturas intermediárias e avançadas exclusivamente no Difícil, protegendo missões, chefes adequados e demais modos; auditorias gráficas e consolidação territorial seguem pendentes.
+
+## Revisão F — inicialização confirmada
+
+Mantenedor confirmou sucesso após solicitação de abertura do jogo. Inicialização Android da F confirmada por relato; save, combate, loot, comércio, hash instalado e equivalência dos demais modos ainda pendentes. F passa a ser referência de inicialização para próxima candidata, preservando E para recuperação. Revisão G: ampliar seletivamente dificuldade de criaturas intermediárias e avançadas no modo Difícil, sem alterações globais ou importação indiscriminada de atributos ENB. Nenhuma mudança de APK nesta etapa.
