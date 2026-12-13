@@ -1,10 +1,15 @@
 # Exiled Kingdoms: Unchated Lands
 
-Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvimento experimental. Base: Reforged PT-BR REV10.4. A primeira compilação Alpha 0.1 foi gerada e validada estaticamente; teste físico e identidade própria pendentes. Não há APK publicado.
+Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvimento experimental. Base: Reforged PT-BR REV10.4. A Alpha 0.1b incorpora a identidade visual aprovada e as alterações de dados da 0.1; compilação e validação estática concluídas, assinatura local e teste físico pendentes. Não há APK publicado.
 
 ## Objetivos
 
 Expansão territorial, missões, economia, exploração, progressão, ambientação e identidade visual própria, preservando compatibilidade de saves quando comprovada por testes.
+
+## Compilação experimental atual
+
+- [Alpha 0.1b: nova identidade e auditoria ENB integral](docs/ALPHA_0_1b.md)
+- [Atualizador visual 0.1b (requer pacote de artes)](scripts/Atualizar_UNCHATED_ALPHA_0_1b.py)
 
 ## Primeira compilação experimental
 
