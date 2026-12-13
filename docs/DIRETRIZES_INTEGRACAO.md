@@ -16,3 +16,7 @@ Unchated Lands é um projeto comunitário de curadoria, integração, adaptaçã
 - Validar mapas recém-gerados e saves antigos, comportamento de facções, densidade de inimigos, acesso/saída, desempenho, drops, XP e progressão. Separar auditoria estática de homologação física.
 
 Objetivo: melhorar, organizar e oferecer experiências novas e coerentes, não maximizar a quantidade de conteúdo importado.
+
+## Adaptação cultural brasileira
+
+Localizar além da tradução literal. Auditar referências, humor, diálogos, nomes, roupas, sprites, sons e recompensas que dependam de contextos culturais externos ou destoem da ambientação medieval. Adaptar seletivamente para o público brasileiro, preservando a função narrativa, as dependências de missões e o equilíbrio. Evitar caricaturas e não substituir conteúdo apenas por sua origem cultural. O encontro Emo mencionado pelo mantenedor é referência de investigação, não identificação confirmada; não importar Sorrow como nova fonte. A Alpha 0.3 adapta o conjunto confirmado Metaleiro. Quando mudar drops, documentar o impacto e testar; não modificar quantidades, chances ou atributos sem justificativa.
