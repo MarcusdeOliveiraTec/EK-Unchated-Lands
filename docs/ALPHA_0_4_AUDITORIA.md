@@ -21,3 +21,17 @@ Comparar APK REV10.4, Alpha 0.3 assinada e ENB local. Identificar conexões e de
 ## Estado
 
 Relatórios anteriores recuperados e triagem realizada. APKs completos não acessíveis nesta sessão para análise direta; auditoria detalhada local necessária. Nenhum mapa, criatura ou APK da 0.4 modificado/compilado. Manter 0.3 funcional para recuperação e assinatura local. Corrigir mensagens de validação de caminhos no próximo atualizador cumulativo.
+
+
+## Resultado da auditoria detalhada do mantenedor
+
+Arquivo AUDITORIA_ALPHA_0_4_DETALHADA.json (schema 0.4-audit-1). APK atual SHA-256 a961274de4e9e1a9353406a5a6c350032b35f6ffda78f8e53dfaedc7e9c48136. 309 mapas atuais e 1271 IDs, sem alterações no inventário em relação à base; 22 mapas ENB exclusivos por caminho, 102 IDs exclusivos, 94 diferenças de objetos spawn (inclui diferenças de propriedades e geometria). 8 mapas têm dependências diretas ausentes, todos os 22 têm ao menos uma referência direta com CRC divergente de recurso presente. 69 IDs têm referências lexicais em objetos, 33 somente em textos; tract é correspondência exata sem ID com innkeeper.
+
+- D8: 46→48. Dois pontos wyvern no ENB: um comum (781,2231) e outro condicionado a evento. Preservar evento e missão odd_couple. Piloto proposto: substituir apenas um slot comum da base por definição wyvern já existente, sem aumentar densidade. Seleção local conservadora por facção, níveis, ausência de ações especiais, proximidade à referência e distância de outros spawns e objetos protegidos; abortar se não houver candidato. Script de entrega local preparado, testado sinteticamente; APK real ainda não produzido.
+- H9_lair: quatro objetos adicionais ligados a Orc Ben, xamã e elite (facções neutral/arena1), diálogo H9_orkben e variáveis ben1/orkben1. Integrar como narrativa, não como inimigos genéricos.
+- H3/H3_cave: aumento de minotauros já presentes; não importar quantidade automaticamente.
+- G10_dang: Covil dos Cultistas, 66 spawns, 107 efeitos, 10 triggers, 12 objetos de conversa, 5 entradas, 8 armadilhas; dependências de variáveis e transições por diálogos. Prioridade de integração territorial depois de verificar scripts, recursos e equilíbrio.
+- H8_mason: 16 spawns, recursos Graveyard.tsx e Graveyard_2.tsx ausentes; revisar entradas repetidas e narrativa.
+- G9_1/G9_1cave e G9_karcer/G9_karcer1: conjuntos de mapas com missões e múltiplos inimigos; preservar base existente, reorganizar sem duplicar. NG e H10: tabernas e interiores como conjunto. H6_podval: arena com 38 spawns, não importar sem redesenho. I10_grot remete ao tutorial protegido. E12_temple sem objetos; K13_labirint_-_Labirint_07 só transições/entrada. C1_test em quarentena.
+
+Limitações: relatório não contém a totalidade dos mapas atuais, registros completos de areas.txt, dependências recursivas, diálogos integrais nem colisão de tiles. Não comprova jogabilidade ou equivalência semântica. Não publicar APKs, dados extraídos, chaves ou relatórios brutos. Nenhum mapa novo importado; candidato piloto ainda condicionado à validação local.
