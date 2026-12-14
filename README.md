@@ -44,4 +44,4 @@ Duas compilações locais passaram na validação estática. Variante básica 0.
 
 ## Créditos e direitos
 
-Projeto não oficial. Exiled Kingdoms e recursos de terceiros pertencem aos respectivos titulares. Reforged: Rodrigo Alexander. ENB Mod+: integração seletiva de 15 recursos na Alpha 0.3, a partir de cópia local autorizada segundo o mantenedor. Nenhum binário ou recurso de terceiros será redistribuído sem autorização.
+Projeto não oficial. Exiled Kingdoms e recursos de terceiros pertencem aos respectivos titulares. Reforged: Rodrigo Alexander. ENB Mod+: integração seletiva de 15 recursos na Alpha 0.3.
