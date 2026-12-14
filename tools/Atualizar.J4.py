@@ -153,7 +153,7 @@ def prepare(z, report):
                 segment,n=re.subn(pattern,lambda m:m.group(1)+new.encode()+m.group(2),segment)
                 need(n==1,"Propriedade XML inesperada "+path+" "+oid)
             return segment
-        patched=re.sub(rb'<object\b[^>]*>.*?</object>',object_patch,raw,flags=re.S)
+        patched=re.sub(rb'<object\b[^>]*(?:/>|>.*?</object>)',object_patch,raw,flags=re.S)
         need(seen==set(edits),"Objetos nao encontrados "+path)
         expected=copy.deepcopy(root)
         for ob in expected.findall(".//object"):
@@ -199,7 +199,7 @@ def verify(base,out,changes):
         for n in na:
             need(b.read(n)==(changes[n] if n in changes else a.read(n)),"Delta divergente "+n)
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument("--root",type=Path,default=Path.home()/"storage/downloads/Unchated_Lands");parser.add_argument("--check",action="store_true");args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument("--root",type=Path,default=Path.home()/"storage/downloads/Unchated_Lands");parser.add_argument("--check",action="store_true");parser.add_argument("--keystore",type=Path);parser.add_argument("--senha-arquivo",type=Path);parser.add_argument("--alias");args=parser.parse_args()
     root=args.root; base=root/"APKs/UL.0.4.J3.apk"; reports=root/"Relatorios";reports.mkdir(parents=True,exist_ok=True)
     for i in range(1,1000):
         tag="J4" if i==1 else "J4."+str(i)
@@ -226,7 +226,7 @@ def main():
             report.update(estado="verificacao_local",etapa="concluido")
             return
         need(shutil.which("apksigner"),"apksigner nao encontrado")
-        ks=Path.home()/"chaves/reforged_ptbr_chave.p12";pw=Path.home()/"chaves/SENHA_DA_CHAVE.txt"
+        ks=args.keystore;pw=args.senha_arquivo;need(ks is not None and pw is not None and args.alias,"Parametros locais de assinatura ausentes")
         need(ks.is_file() and pw.is_file(),"Chave local ausente");need(cert(base)==[CERT],"Certificado base divergente")
         cache=Path.home()/".cache/unchated-j4";cache.mkdir(parents=True,exist_ok=True)
         with tempfile.TemporaryDirectory(dir=cache,prefix=tag+"-") as td:
@@ -237,7 +237,7 @@ def main():
                     if not sig(x.filename):b.writestr(x,changes[x.filename] if x.filename in changes else a.read(x))
             verify(base,u,changes)
             report["etapa"]="assinatura"
-            result=subprocess.run(["apksigner","sign","--ks",str(ks),"--ks-key-alias","reforgedptbr","--v1-signing-enabled","true","--v2-signing-enabled","true","--out",str(s),"--ks-pass","file:"+str(pw),str(u)],capture_output=True,text=True)
+            result=subprocess.run(["apksigner","sign","--ks",str(ks),"--ks-key-alias",args.alias,"--v1-signing-enabled","true","--v2-signing-enabled","true","--out",str(s),"--ks-pass","file:"+str(pw),str(u)],capture_output=True,text=True)
             need(result.returncode==0,"Falha de assinatura: "+result.stderr[-3000:]);need(cert(s)==[CERT],"Certificado final divergente")
             verify(base,s,changes)
             report["etapa"]="publicacao"; expected=sha(s);partial=dest.with_suffix(".apk.partial")
