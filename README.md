@@ -1,22 +1,26 @@
 # Exiled Kingdoms: Unchated Lands
 
-Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvimento experimental. Base: Reforged PT-BR REV10.4. A Alpha 0.1b incorpora a identidade visual aprovada e as alterações de dados da 0.1; compilação e validação estática concluídas, instalação, abertura e acesso ao jogo confirmados no Android em 13/12/2026; homologação funcional completa pendente. Não há APK publicado.
+Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvimento experimental. Base: Reforged PT-BR REV10.4. A Alpha 0.4 está em evolução local, com revisões territoriais e de interface. Homologação funcional completa pendente. Não há APK publicado.
 
 ## Objetivos
 
 Expansão territorial, missões, economia, exploração, progressão, ambientação e identidade visual própria, preservando compatibilidade de saves quando comprovada por testes.
 
-## Em desenvolvimento — Alpha 0.4
+## Em desenvolvimento — Alpha 0.4 / J8UI2
 
+- J8UI2C2: instalação e melhorias visuais confirmadas pelo mantenedor; homologação parcial. J8UI2C3: ajuste de transparência da recarga preparado, resultado físico pendente.
+- Foco atual: concluir correções de interface, HUD, habilidades, Solliga e diálogos; não iniciar expansão ou novos sistemas nesta etapa.
+- [Plano diretor vigente e prioridades](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md)
 - [Auditoria territorial e de encontros](docs/ALPHA_0_4_AUDITORIA.md)
-- Nenhum APK 0.4 compilado; integração condicionada à análise detalhada dos recursos locais.
+- Próxima frente após as correções: J9 marítima, acessibilidade integral da Ilha das Serpentes e ilhotas; depois Thuram, ambientação viva e estudos de identidade própria conforme plano diretor.
+- Desenvolvimento experimental também como aprendizado para Abandoned Kingdoms, sem copiar os recursos ou o código de EK para o futuro jogo.
 
-## Compilação experimental atual — Alpha 0.3
+## Compilação anterior — Alpha 0.3
 
 - [Alpha 0.3: integração ENB e adaptação cultural](docs/ALPHA_0_3.md)
 - [Atualizador cumulativo 0.3](scripts/Atualizar_UNCHATED_ALPHA_0_3.py)
 
-Compilação, assinatura local, instalação e abertura normal confirmadas pelo mantenedor em 13/12/2026. Alpha 0.3 é a referência de inicialização funcional; homologação completa pendente. Preservar Alpha 0.2 para recuperação.
+Compilação, assinatura local, instalação e abertura normal confirmadas pelo mantenedor em 13/12/2026. Alpha 0.3 foi a referência de inicialização funcional naquela etapa; homologação completa pendente. Preservar Alpha 0.2 para recuperação.
 
 ## Compilação anterior — Alpha 0.2
 
@@ -41,6 +45,7 @@ Duas compilações locais passaram na validação estática. Variante básica 0.
 - [Planejamento, decisões e banco de 21 ideias](docs/PLANEJAMENTO.md)
 - [Diretrizes de desenvolvimento](AGENTS.md)
 - [Roadmap](docs/ROADMAP.md)
+- [Plano diretor de desenvolvimento (ordem vigente)](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md)
 
 ## Créditos e direitos
 
