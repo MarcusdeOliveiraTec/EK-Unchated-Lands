@@ -9,7 +9,7 @@ Expansão territorial, missões, economia, exploração, progressão, ambientaç
 ## Em desenvolvimento — Alpha 0.4 / J8UI2
 
 - C6E2: base funcional e visual aprovada pelo mantenedor; C6E com VerifyError descartada.
-- C7: candidato local com ajuste proporcional de vida/mana; homologação Android pendente. Auditoria de consumíveis e itens gerais em paralelo, sem equipamentos ou mudanças no HUD aprovado.
+- C7: ajuste proporcional de vida/mana; C7A (duas poções menores) aprovada pelo mantenedor após correção do comando de abertura. C7B: candidata local com 12 ícones de resistência e utilidade; homologação Android pendente. Auditoria de consumíveis e itens gerais em paralelo, sem equipamentos ou mudanças no HUD aprovado.
 - [Estado C6E2/C7, escopo e gestão](docs/J8UI2C7_STATUS.md)
 - [Plano diretor vigente e prioridades](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md)
 - [Auditoria territorial e de encontros](docs/ALPHA_0_4_AUDITORIA.md)
