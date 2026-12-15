@@ -15,3 +15,7 @@
 
 ## Fluxo de gestão
 Registrar cada frente em issue com objetivo, escopo, prioridade, base, dependências, estado, critério de saída, evidência e rollback. Estados: backlog, análise, aprovado, implementação, candidato, homologação, concluído, bloqueado/pausado. Reordenar quando o mantenedor decidir. Atualizar documentação e issues a cada revisão; não marcar concluído antes de evidência. Manter código/documentação próprios no GitHub, sem APK ou DEX proprietário.
+
+## Auditoria real dos itens — coleta recebida
+
+Integridade ZIP e hashes dos arquivos declarados confirmados. 185 identificadores: 157 em triagem, 13 modificados desde J8UI1 (preservar), 11 bloqueados por equipamento nos dois descritores, 2 divergências (bear_head2/bear_head3), 2 sem região (1pouch/mushroom). Normal 604 IDs, linear 603. totem6 sobrepõe sash_white na variante linear. Cura 60/90 HP e mana 35/70 MP confirmadas por regras e pixels. Catálogo local de seis folhas e CSV, sem publicar texturas proprietárias. Piloto proposto: cura 30 HP e mana 20 MP; nenhuma alteração de APK nesta auditoria. Issue #2 atualizada. Homologação C7 ainda não confirmada.
