@@ -2,6 +2,10 @@
 
 Registro de decisões e ideias — 13/12/2026. Grafia escolhida pelo mantenedor: **Unchated Lands**. Projeto independente iniciado em 13/12/2026; planejamento migrado do Reforged. Repositório público confirmado; somente documentação e código próprio.
 
+## Atualização de direção — 15/12/2026
+
+O [Plano diretor de desenvolvimento](PLANO_DIRETOR_DESENVOLVIMENTO.md) contém a ordem operacional vigente e substitui o roadmap preliminar abaixo como referência de execução. Continuar apenas as correções J8UI2 em curso; expansão marítima, acesso integral à Ilha das Serpentes e ilhotas, investigação das ilhas nevadas de Thuram, vida aquática e ambiental, efeitos visuais próprios e estudo de classe adicional ficam registrados para os ciclos posteriores, sem antecipação de implementação. Preservar os quatro arquétipos atuais e usar os aprendizados no futuro Abandoned Kingdoms sem copiar EK. As diretrizes de autoria e integração seletiva permanecem válidas.
+
 ## Ordem e limites
 - REV10.4 instalada e aberta no Android, comércio parcialmente validado em Kingsbird. Homologação completa em paralelo; brasão Solliga ainda exibe ?. Não reabrir Reforged por isso.
 - Usar a REV10.4 homologada como candidata a base, preservando as melhorias acumuladas da REV10E2, IDs, progressão, inventário, reputação, companheiros, missões e saves. Testar EK.bak, inclusive partida em andamento e personagem novo. Package ID e coexistência dos apps ainda a decidir; não garantir compatibilidade sem teste.
@@ -54,4 +58,4 @@ Catálogos gerais: https://www.nexusmods.com/exiledkingdoms/mods/ e https://stea
 Para cada mod: registrar versão, autor, link, hash, plataforma, licença/permissões, recursos exclusivos, duplicações, dependências, IDs conflitantes, impacto em saves e desempenho, decisão (aproveitar integral/parcial, adaptar, descartar). Testes de inicialização, assinatura, atlas, DEX, importação de saves, missões protegidas e progressão inicial/avançada. Não publicar APK, DEX ou recursos de terceiros sem autorização; nunca publicar chaves ou saves.
 
 ## Roadmap preliminar
-0.1 base/identidade/saves; 0.2 auditoria ENB e revisão temática; 0.3 visual/áudio; 0.4 loot/economia; 0.5 dificuldade/progressão; 0.6 expansão de mundo/missões; 1.0 consolidação. Ordem revisável. Status atual: estruturação iniciada; nenhuma integração de recursos externos iniciada.
+0.1 base/identidade/saves; 0.2 auditoria ENB e revisão temática; 0.3 visual/áudio; 0.4 loot/economia; 0.5 dificuldade/progressão; 0.6 expansão de mundo/missões; 1.0 consolidação. Ordem revisável. Status histórico em 13/12/2026: estruturação iniciada; nenhuma integração de recursos externos iniciada. Para o estado atual, consultar o plano diretor e a auditoria Alpha 0.4.
