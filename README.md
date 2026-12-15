@@ -8,8 +8,9 @@ Expansão territorial, missões, economia, exploração, progressão, ambientaç
 
 ## Em desenvolvimento — Alpha 0.4 / J8UI2
 
-- J8UI2C2: instalação e melhorias visuais confirmadas pelo mantenedor; homologação parcial. J8UI2C3: ajuste de transparência da recarga preparado, resultado físico pendente.
-- Foco atual: concluir correções de interface, HUD, habilidades, Solliga e diálogos; não iniciar expansão ou novos sistemas nesta etapa.
+- C6E2: base funcional e visual aprovada pelo mantenedor; C6E com VerifyError descartada.
+- C7: candidato local com ajuste proporcional de vida/mana; homologação Android pendente. Auditoria de consumíveis e itens gerais em paralelo, sem equipamentos ou mudanças no HUD aprovado.
+- [Estado C6E2/C7, escopo e gestão](docs/J8UI2C7_STATUS.md)
 - [Plano diretor vigente e prioridades](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md)
 - [Auditoria territorial e de encontros](docs/ALPHA_0_4_AUDITORIA.md)
 - Próxima frente após as correções: J9 marítima, acessibilidade integral da Ilha das Serpentes e ilhotas; depois Thuram, ambientação viva e estudos de identidade própria conforme plano diretor.
