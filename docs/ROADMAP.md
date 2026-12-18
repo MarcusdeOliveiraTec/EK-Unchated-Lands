@@ -3,9 +3,9 @@
 Atualização: 17/12/2026. Referência operacional: [Estado J11 e frentes de execução](J11_STATUS_E_EXECUCAO.md). Decisões anteriores: [Plano diretor](PLANO_DIRETOR_DESENVOLVIMENTO.md).
 
 ## Ordem vigente
-1. J12A é a última compilação confirmada pelo mantenedor; J12B candidata restaura o escudo pré-J11X e amplia ambientação. Homologar abertura, save, aparência, desempenho e colisões.
+1. J12B é a última compilação confirmada pelo mantenedor. J12C candidata substitui movimento contínuo das árvores por rajadas localizadas com calmaria e repouso em interiores; testar abertura, save, aparência, desempenho e colisões.
 2. Validar cobertura aquática e concluir lacunas reais, incluindo cachoeiras/correntezas quando tecnicamente viáveis. Congelar o aprovado.
-3. Lotes maiores em paralelo: animações corporais, modelos distintos de criaturas/equipamentos, curadoria visual de itens com alternativas coerentes à função, vegetação e ambientação viva, efeitos ainda inéditos. HUD, interface e controles autorizados para melhorias inéditas, sem desfazer alterações anteriores. Exigir diferenças visíveis e testes.
+3. Lotes maiores em paralelo: animações corporais, modelos distintos de criaturas/equipamentos, curadoria visual de itens com alternativas coerentes à função, vegetação e ambientação viva, efeitos ainda inéditos. Vegetação deve responder a rajadas localizadas, sem balanço permanente e simultâneo. HUD, interface e controles autorizados para melhorias inéditas, sem desfazer alterações anteriores. Exigir diferenças visíveis e testes.
 4. Encerrar frente gráfica com regressão e documentação; preservar as alterações aprovadas de HUD, controles, DEX e artes, salvo defeito comprovado ou autorização explícita.
 5. Território, arquitetura urbana, Thuram, ilhas, balanceamento e sistemas novos permanecem suspensos até retomada expressa do mantenedor. A [exploração de dragões](DRAGOES_EXPANSAO_FUTURA.md) foi incluída no backlog de expansão futura.
 
