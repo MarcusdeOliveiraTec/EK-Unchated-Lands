@@ -3,7 +3,7 @@
 Atualização: 17/12/2026. Referência operacional: [Estado J11 e frentes de execução](J11_STATUS_E_EXECUCAO.md). Decisões anteriores: [Plano diretor](PLANO_DIRETOR_DESENVOLVIMENTO.md).
 
 ## Ordem vigente
-1. J12C é a última compilação confirmada pelo mantenedor; homologar rajadas, abertura e save. J12D candidata amplia símbolos arcanos e fontes ambientais; testar renderização e desempenho.
+1. J12D é a última compilação confirmada pelo mantenedor após correção v2. J12E candidata: piloto de vento visível em três mapas, sincronizado com as fases existentes. Validar abertura, save, aparência, desempenho e sincronização antes de ampliar.
 2. Validar cobertura aquática e concluir lacunas reais, incluindo cachoeiras/correntezas quando tecnicamente viáveis. Congelar o aprovado.
 3. Lotes maiores em paralelo: animações corporais, modelos distintos de criaturas/equipamentos, curadoria visual de itens com alternativas coerentes à função, vegetação e ambientação viva, efeitos ainda inéditos. Vegetação deve responder a rajadas localizadas, sem balanço permanente e simultâneo. Pesquisar vento visível com folhas, poeira e partículas sutis sincronizadas com as rajadas, piloto antes de ampliar; não alterar ordem das demais frentes. HUD, interface e controles autorizados para melhorias inéditas, sem desfazer alterações anteriores. Exigir diferenças visíveis e testes.
 4. Encerrar frente gráfica com regressão e documentação; preservar as alterações aprovadas de HUD, controles, DEX e artes, salvo defeito comprovado ou autorização explícita.
