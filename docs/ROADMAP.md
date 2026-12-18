@@ -1,16 +1,15 @@
 # Roadmap
 
-Atualização: 15/12/2026. A sequência operacional vigente está no [Plano diretor de desenvolvimento](PLANO_DIRETOR_DESENVOLVIMENTO.md), com critérios de saída e backlog. O [histórico técnico da Alpha 0.4](ALPHA_0_4_AUDITORIA.md) preserva as decisões e evidências anteriores.
+Atualização: 17/12/2026. Referência operacional: [Estado J11 e frentes de execução](J11_STATUS_E_EXECUCAO.md). Decisões anteriores: [Plano diretor](PLANO_DIRETOR_DESENVOLVIMENTO.md).
 
-## Ordem de execução atual
+## Ordem vigente
+1. Recuperar J11X, sem nova arte; J11W é a última base funcional.
+2. Validar cobertura aquática e concluir lacunas reais, incluindo cachoeiras/correntezas quando tecnicamente viáveis. Congelar o aprovado.
+3. Lotes maiores em paralelo: animações corporais, modelos distintos de criaturas/equipamentos, vegetação e ambientação viva, efeitos ainda inéditos. Exigir diferenças visíveis e testes.
+4. Encerrar frente gráfica com regressão e documentação; não reabrir HUD, controles, DEX ou artes aprovadas sem defeito comprovado ou autorização.
+5. Território, arquitetura urbana, Thuram, ilhas, balanceamento e sistemas novos permanecem suspensos até retomada expressa do mantenedor.
 
-1. J8UI2: continuar exclusivamente as correções de interface, HUD, cooldown, habilidades, Solliga e localização PT-BR; homologar as alterações já feitas.
-2. J9: retomar expansão marítima, verificar a acessibilidade integral da Ilha das Serpentes e das pequenas ilhas vizinhas, sem duplicar a cadeia J6.
-3. Thuram: preservar o planejamento existente, verificar integração do arquipélago nevado e continuidade com Deepfrost.
-4. Ambientação viva: água e demais biomas, com piloto visual e auditoria de recursos.
-5. Identidade própria: estudo de efeitos de habilidades e eventual nova classe, sem antecipar sistemas; cidade/arena PvE, equilíbrio e regressão permanecem no plano diretor.
-
-Nenhuma expansão ou classe nova iniciada por esta atualização documental. J8UI2C2 tem validação visual parcial pelo mantenedor; C3 de transparência aguarda confirmação no aparelho.
+A compilação não equivale à homologação física. Não gerar um APK por pequeno retoque.
 
 ## Roadmap preliminar histórico (13/12/2026)
 
