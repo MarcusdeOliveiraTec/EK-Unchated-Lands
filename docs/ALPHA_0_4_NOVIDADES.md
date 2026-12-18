@@ -1,6 +1,6 @@
 # Unchated Lands — Alpha 0.4
-## Notas acumuladas da versão | revisão J12I
-Atualizado em 18/12/2026. A compilação local J12I foi confirmada pelo mantenedor. A homologação de todos os recursos em jogo ainda está em andamento. A J12J é candidata e não integra estas notas de distribuição. O texto descreve implementações acumuladas registradas no desenvolvimento, não uma garantia de funcionamento de cada recurso em todos os aparelhos.
+## Notas acumuladas da versão | revisão J12L
+Atualizado em 18/12/2026. O funcionamento geral da J12L foi confirmado pelo mantenedor. A homologação de todos os recursos em jogo ainda está em andamento. O texto descreve implementações acumuladas registradas no desenvolvimento, não uma garantia de funcionamento de cada recurso em todos os aparelhos.
 
 ## Mundo e exploração
 - Expansão do Reino dos Orcs, com capital Urk-Daonassar, conexões regionais e conteúdo de exploração.
@@ -49,7 +49,7 @@ Novas cadeias e experiências de investigação, resgate, exploração, decisõe
 - As contagens referem-se aos registros técnicos das revisões; não constituem medição independente da renderização de todo o mundo.
 
 ## Ainda em desenvolvimento (não faz parte das promessas desta versão)
-Cachoeiras e correntezas, cobertura aquática final, moinhos, vento visível com partículas por bioma, iluminação e clima ampliados, fauna ambiental, novas animações corporais, curadoria de itens e melhorias inéditas da interface. Expansões futuras de Thuram, ilhas e dragões, e novos sistemas, permanecem no planejamento. J12J (lobo de fogo, outras referências visuais de criaturas e ilustrações de ajuda) aguarda compilação e validação física.
+Cachoeiras e correntezas, cobertura aquática final, moinhos, vento visível com partículas por bioma, iluminação e clima ampliados, fauna ambiental, novas animações corporais, curadoria de itens e melhorias inéditas da interface. Expansões futuras de Thuram, ilhas e dragões, e novos sistemas, permanecem no planejamento. J12J–J12L: lobo de fogo com pelagem vermelha sem chamas sobrepostas, diferenciação visual de outras criaturas, atualização seletiva das ilustrações de ajuda e reconstrução localizada da água da Floresta Sagar Noroeste. A validação visual específica permanece em andamento.
 
 ## Instalação e relatos
 Android. Antes de atualizar, exporte e guarde seus saves. A atualização sobre uma instalação existente depende da identidade do pacote e da assinatura; não desinstale uma versão que contenha seu progresso sem backup. Compatibilidade integral de saves e dispositivos ainda não garantida. Em caso de problema, informe revisão, versão do Android, região, missão e passos para reproduzir; não publique saves, chaves ou informações pessoais.
