@@ -41,14 +41,14 @@ HUD, controles, ícones de habilidades e itens, consumíveis, anéis, equipament
 | Informação | Situação |
 | --- | --- |
 | Versão do projeto | Alpha 0.4 |
-| Última compilação local confirmada | J12I |
+| Última compilação local confirmada | J12L |
 | Plataforma | Android |
 | Estado | Desenvolvimento experimental |
 | Download público | Ainda não publicado |
 
 [Acompanhar versões e downloads no GitHub Releases](https://github.com/MarcusdeOliveiraTec/EK-Unchated-Lands/releases)
 
-A revisão J12I foi compilada localmente, conforme confirmação do mantenedor. Inclui a diferenciação visual de criaturas e NPCs, além das melhorias acumuladas. A J12J é candidata em teste, com um novo sprite para o lobo de fogo, referências visuais de outras criaturas e ilustrações de ajuda atualizadas. A homologação completa de missões, desempenho, compatibilidade de saves e recursos gráficos permanece em andamento.
+A revisão J12L funciona conforme confirmação do mantenedor. Inclui as melhorias acumuladas, a identidade visual do lobo de fogo sem chamas sobrepostas e a reconstrução localizada da água da Floresta Sagar Noroeste. A homologação visual específica da água e dos demais recursos continua em andamento.
 
 ### Antes de instalar
 Faça backup/exportação de seus saves. Não desinstale uma versão com progresso salvo sem ter uma cópia segura. A atualização direta depende da assinatura e do identificador do pacote instalado. Como esta é uma alpha, podem existir problemas de compatibilidade e conteúdo em desenvolvimento.
