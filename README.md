@@ -6,14 +6,15 @@ Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvi
 
 Expansão territorial, missões, economia, exploração, progressão, ambientação e identidade visual própria, preservando compatibilidade de saves quando comprovada por testes.
 
-## Em desenvolvimento — Alpha 0.4 / J11
+## Em desenvolvimento — Alpha 0.4 / J12
 
 - J11W: última revisão funcional informada pelo mantenedor; APK compilado e certificado verificado no Termux. Ampliação da água animada em 49 mapas (62.211 células convertidas nesta revisão).
 - J11X: candidata com ampliação aquática em sete famílias e quatro efeitos redesenhados. Após recuperação do empacotamento, compilação confirmada pelo mantenedor. Abertura, save e aparência ainda não homologados.
 - J11Y e J11Z: compilação confirmada pelo mantenedor; anéis J11Z rejeitados visualmente, substituir por modelos prontos externos. Demais testes físicos específicos pendentes.
+- J12A: novos anéis externos, árvores e portais vermelhos; compilação confirmada pelo mantenedor. J12B candidata: restauração do escudo anterior, névoa e cultivos animados; homologação pendente.
 - [Pesquisa de dragões para expansão futura](docs/DRAGOES_EXPANSAO_FUTURA.md).
 - [Estado operacional, decisões e frentes de execução J11](docs/J11_STATUS_E_EXECUCAO.md).
-- Congelar interface, DEX funcional, equipamentos e recursos gráficos aprovados. Priorizar melhorias perceptíveis ainda inéditas em lotes maiores, incluindo curadoria visual de itens com alternativas coerentes à função. Expansões, reformas urbanas e balanceamento permanecem suspensos durante esta frente.
+- Preservar as alterações aprovadas de interface, controles, DEX funcional, equipamentos e recursos gráficos; melhorias inéditas de HUD, interface e controles autorizadas. Priorizar melhorias perceptíveis ainda inéditas em lotes maiores, incluindo curadoria visual de itens com alternativas coerentes à função. Expansões, reformas urbanas e balanceamento permanecem suspensos durante esta frente.
 - [Plano diretor vigente e prioridades](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md).
 - [Histórico técnico anterior](docs/J8UI2C7_STATUS.md) e [auditoria territorial](docs/ALPHA_0_4_AUDITORIA.md).
 
