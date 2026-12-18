@@ -10,6 +10,8 @@ Expansão territorial, missões, economia, exploração, progressão, ambientaç
 
 - J11W: última revisão funcional informada pelo mantenedor; APK compilado e certificado verificado no Termux. Ampliação da água animada em 49 mapas (62.211 células convertidas nesta revisão).
 - J11X: candidata com ampliação aquática em sete famílias e quatro efeitos redesenhados. Após recuperação do empacotamento, compilação confirmada pelo mantenedor. Abertura, save e aparência ainda não homologados.
+- J11Y e J11Z: compilação confirmada pelo mantenedor; anéis J11Z rejeitados visualmente, substituir por modelos prontos externos. Demais testes físicos específicos pendentes.
+- [Pesquisa de dragões para expansão futura](docs/DRAGOES_EXPANSAO_FUTURA.md).
 - [Estado operacional, decisões e frentes de execução J11](docs/J11_STATUS_E_EXECUCAO.md).
 - Congelar interface, DEX funcional, equipamentos e recursos gráficos aprovados. Priorizar melhorias perceptíveis ainda inéditas em lotes maiores, incluindo curadoria visual de itens com alternativas coerentes à função. Expansões, reformas urbanas e balanceamento permanecem suspensos durante esta frente.
 - [Plano diretor vigente e prioridades](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md).
