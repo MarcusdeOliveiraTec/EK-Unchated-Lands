@@ -3,9 +3,9 @@
 Atualização: 17/12/2026. Referência operacional: [Estado J11 e frentes de execução](J11_STATUS_E_EXECUCAO.md). Decisões anteriores: [Plano diretor](PLANO_DIRETOR_DESENVOLVIMENTO.md).
 
 ## Ordem vigente
-1. Recuperar J11X, sem nova arte; J11W é a última base funcional.
+1. J11X compilada conforme mantenedor; confirmar funcionamento e renderização. J11W é a última base com funcionamento confirmado.
 2. Validar cobertura aquática e concluir lacunas reais, incluindo cachoeiras/correntezas quando tecnicamente viáveis. Congelar o aprovado.
-3. Lotes maiores em paralelo: animações corporais, modelos distintos de criaturas/equipamentos, vegetação e ambientação viva, efeitos ainda inéditos. Exigir diferenças visíveis e testes.
+3. Lotes maiores em paralelo: animações corporais, modelos distintos de criaturas/equipamentos, curadoria visual de itens com alternativas coerentes à função, vegetação e ambientação viva, efeitos ainda inéditos. Exigir diferenças visíveis e testes.
 4. Encerrar frente gráfica com regressão e documentação; não reabrir HUD, controles, DEX ou artes aprovadas sem defeito comprovado ou autorização.
 5. Território, arquitetura urbana, Thuram, ilhas, balanceamento e sistemas novos permanecem suspensos até retomada expressa do mantenedor.
 
