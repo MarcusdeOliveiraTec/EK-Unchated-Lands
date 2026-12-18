@@ -15,9 +15,9 @@ O que funciona e foi aprovado deve permanecer congelado. Reabrir exclusivamente 
 | J11T v2 | 11 recursos com hashes da coleta real de 703 entradas; projéteis, sete efeitos, espadas e terreno | Compilação confirmada; base usada nas revisões posteriores |
 | J11U | 32 sprites de armaduras masculinas, quatro criaturas | Validação geral confirmada |
 | J11V | 6 mapas/1650 células candidatas e 24 sprites de elmos | Compilou; mantenedor rejeitou ganho visual dos retoques de elmo, sem solicitar reversão; congelar |
-| J11W | 49 mapas, 62.211 células aquáticas, 2 recursos adicionais | Captura confirma 51/51 aplicáveis, APK 362 MiB gerado 22:12, DEX preservado e certificado verificado; jogo normal informado. Última base funcional |
+| J11W | 49 mapas, 62.211 células aquáticas, 2 recursos adicionais | Captura confirma 51/51 aplicáveis, APK 362 MiB gerado 22:12, DEX preservado e certificado verificado; jogo normal informado. Última base com funcionamento geral confirmado |
 | J11X r1 | 92 mapas, 51.129 células aquáticas candidatas em sete famílias, 17 pares atlas/tileset, 4 efeitos redesenhados, 96 modificações + 34 adições | Candidata; Termux não retornou ao prompt. Não há confirmação de APK, assinatura ou homologação. Não promover a base |
-| J11X reparo r2 | Mesmo pacote gráfico; extração base85 por blocos, progresso por fase; sem nova arte | Sintaxe, SHA do pacote, integridade ZIP e 130 hashes de payload verificados localmente. Execução física pendente |
+| J11X reparo r2 | Mesmo pacote gráfico; extração base85 por blocos, progresso por fase; sem nova arte | Sintaxe, SHA do pacote, integridade ZIP e 130 hashes de payload verificados localmente. Mantenedor confirmou compilação em 17/12/2026; execução dentro do jogo e aparência ainda não confirmadas |
 
 Não somar contagens de mapas/células de versões como cobertura mundial única: há sobreposição e não há auditoria final de renderização. Funcionamento geral não é homologação específica de todas as missões/efeitos.
 
@@ -31,19 +31,23 @@ O atualizador original contém 17.127.050 caracteres base85 distribuídos em mai
 | DEX J11M e colisão jogador/companheiros | Congelada | Casos de passagem confirmados; preservar byte a byte; linha de visão residual só por defeito comprovado |
 | Equipamentos já revisados e elmos | Congelada | Não gastar etapas com acabamento imperceptível; não reverter sem solicitação |
 | Água de J11W já aprovada | Preservar | Não reprocessar por preferência estética; somente lacuna comprovada ou defeito |
-| J11X água restante | Bloqueada em compilação | Resolver atualização; testar biomas, margens, emendas, desempenho e colisão; fechar após cobertura auditada, sem retrabalho de mapas aprovados |
+| J11X água restante | Compilada; validação visual pendente | Testar biomas, margens, emendas, desempenho e colisão; fechar após cobertura auditada, sem retrabalho de mapas aprovados |
 | Cachoeiras, espuma e correntezas | Pendente | Identificar referências e suporte efetivo de animação; integrar onde houver contexto; teste real |
 | Efeitos de habilidades | Parcial; congelar efeitos aprovados | Só novos efeitos ainda ausentes ou defeitos concretos, manter dano/recarga |
 | Animações corporais de combate | Pendente | Mudança de sequência/movimento perceptível, sincronização camadas/armas, teste real; não contar recolor como animação nova |
 | Criaturas, NPCs, armas, escudos e modelos realmente distintos | Pendente seletiva | Curadoria autorizada, melhoria visível em tamanho de jogo, referência correta e sem regressão |
+| Curadoria visual de itens do jogo | Pendente; autorizada em 17/12 | Substituições visualmente superiores e semanticamente coerentes; preservar mecânicas e artes aprovadas |
 | Vegetação animada, clima, iluminação, fauna ambiental | Pendente | Investigar capacidade do motor e desempenho, piloto em recursos ainda não modernizados |
 | Tradução/diário/contratos e regressões | Somente defeitos comprovados nesta fase | Não reabrir textos aprovados; verificar notificações recorrentes Freetown se reproduzidas |
 | Território, arquitetura, Thuram, ilhas, arena, classe nova, balanceamento | Suspensa nesta fase | Retomar apenas por decisão do mantenedor após encerramento gráfico |
 
 ## Ordem operacional
-1. Diagnosticar sessão Termux, confirmar ou recuperar J11X sem alterar seu conteúdo gráfico.
+1. J11X compilada segundo o mantenedor; confirmar abertura, save e renderização antes de depender dela. J11W permanece como recuperação.
 2. Após J11X validada, fechar o sistema aquático com auditoria de cobertura e lacunas reais; se já atende, congelar. Cachoeiras/correntezas apenas onde viáveis.
-3. Em paralelo preparar um lote grande de animações corporais, modelos distintos, ambientação viva e efeitos ainda inéditos; selecionar por diferença perceptível em escala real e compatibilidade técnica. Não obrigar download para cada ajuste.
+3. Em paralelo preparar um lote grande de animações corporais, modelos distintos, curadoria visual de itens, ambientação viva e efeitos ainda inéditos; selecionar por diferença perceptível em escala real e compatibilidade técnica. Não obrigar download para cada ajuste.
 4. Homologar por função, atualizar documentos/registro de alterações e encerrar etapa gráfica com lista explícita do que foi implementado, rejeitado, congelado e adiado. Preservar decisões anteriores de expansão e equilíbrio no plano diretor.
 
 Nenhum APK nem recurso de terceiros foi publicado por esta atualização documental.
+
+## Decisão adicional — curadoria visual dos itens (17/12/2026)
+Curadoria visual de itens do jogo: substituir seletivamente artes, ícones e, quando aplicável, modelos físicos de itens cuja aparência seja genérica, incoerente com a função ou claramente inferior a uma alternativa existente autorizada. Priorizar diferença perceptível na escala real do jogo, silhueta, material, função e identidade por família (armas, escudos, armaduras, poções de cura/mana/restauração, pergaminhos, acessórios, ingredientes, materiais e itens de missão). Diferenciar variantes e tiers sem depender exclusivamente da cor; evitar duplicatas confusas. Comparar alternativas lado a lado, verificar aliases, atlas normal/linear, referências de equipamento corpo a corpo/à distância, dimensões, transparência, animações e consumidores compartilhados. Preservar IDs, nomes funcionais, atributos, efeitos, preços, drops, receitas, missões, saves e artes já aprovadas; não substituir o item lógico nem alterar balanceamento nesta frente. Não gerar arte de itens por IA; aproveitar recursos existentes autorizados e registrar origem/créditos. Não publicar payload proprietário. Agrupar no próximo lote gráfico maior e fechar por famílias após validação visual; não revisitar por retoques imperceptíveis.
