@@ -12,3 +12,5 @@
 - Aplicar obrigatoriamente [diretrizes permanentes de integração e autoria](docs/DIRETRIZES_INTEGRACAO.md) antes de importar conteúdo, especialmente mapas, criaturas, facções e encontros. Não empilhar inimigos ou fundir tabelas automaticamente.
 
 - Decisão do mantenedor de 17/12/2026: preservar/congelar recursos aprovados, sem reabrir por retoques imperceptíveis; mudanças pontuais internamente, porém agrupar entregas independentes em lotes maiores para evitar instalações a cada ajuste. Só revisitar por defeito reproduzível, lacuna comprovada, regressão ou autorização expressa. Consultar docs/J11_STATUS_E_EXECUCAO.md antes de trabalhar. Não promover candidato sem confirmação de compilação e funcionamento; manter logs de progresso em atualizadores pesados.
+
+- Neste projeto Unchated Lands, quando o mantenedor mencionar Linear, interpretar como GitHub. Anéis rejeitados na J11Z: usar modelos prontos externos, autorizados e avaliados em escala de jogo; não repetir montagem improvisada de aros e gemas.
