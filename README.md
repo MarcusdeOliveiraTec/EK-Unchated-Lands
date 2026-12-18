@@ -9,9 +9,9 @@ Expansão territorial, missões, economia, exploração, progressão, ambientaç
 ## Em desenvolvimento — Alpha 0.4 / J11
 
 - J11W: última revisão funcional informada pelo mantenedor; APK compilado e certificado verificado no Termux. Ampliação da água animada em 49 mapas (62.211 células convertidas nesta revisão).
-- J11X: candidata com ampliação aquática em sete famílias e quatro efeitos redesenhados. Execução do atualizador interrompida/sem conclusão confirmada; recuperação de empacotamento preparada sem mudar os recursos. Não é versão homologada.
+- J11X: candidata com ampliação aquática em sete famílias e quatro efeitos redesenhados. Após recuperação do empacotamento, compilação confirmada pelo mantenedor. Abertura, save e aparência ainda não homologados.
 - [Estado operacional, decisões e frentes de execução J11](docs/J11_STATUS_E_EXECUCAO.md).
-- Congelar interface, DEX funcional, equipamentos e recursos gráficos aprovados. Priorizar melhorias perceptíveis ainda inéditas em lotes maiores. Expansões, reformas urbanas e balanceamento permanecem suspensos durante esta frente.
+- Congelar interface, DEX funcional, equipamentos e recursos gráficos aprovados. Priorizar melhorias perceptíveis ainda inéditas em lotes maiores, incluindo curadoria visual de itens com alternativas coerentes à função. Expansões, reformas urbanas e balanceamento permanecem suspensos durante esta frente.
 - [Plano diretor vigente e prioridades](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md).
 - [Histórico técnico anterior](docs/J8UI2C7_STATUS.md) e [auditoria territorial](docs/ALPHA_0_4_AUDITORIA.md).
 
