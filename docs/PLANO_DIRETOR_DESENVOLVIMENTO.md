@@ -2,7 +2,13 @@
 
 Data inicial: 14/12/2026. Revisão do mantenedor: 15/12/2026. Ordem de trabalho vigente, consolidando as decisões anteriores. Este documento é a referência de ordem, dependências e critérios de entrega; o histórico técnico permanece em ALPHA_0_4_AUDITORIA.md. Não representa homologação de conteúdo ainda não testado.
 
-## Decisão operacional mais recente — 17/12/2026, após J11W
+## Decisão operacional mais recente — 17/12/2026, após J12A
+
+Decisão do mantenedor (17/12/2026, após J12A): HUD, interface e controles voltam a ser frentes autorizadas para melhorias inéditas, preservando integralmente as alterações já realizadas/aprovadas. Não reabrir desenhos, ações, áreas de toque ou lógica aprovada por preferência estética; investigar lacunas e defeitos reais, comparar antes/depois e testar regressão Android. DEX J11M continua preservado até proposta específica, com verificação de código e homologação física. Exceção explícita: restaurar o efeito de escudo de proteção anterior à J11X, rejeitado o hexágono atual. Manter ordem de execução e restrições das demais frentes; sem expansão ou balanceamento nesta revisão.
+
+J12A compilada conforme mantenedor; J12B candidata. Para os detalhes técnicos e estado atual, consultar [estado operacional](J11_STATUS_E_EXECUCAO.md).
+
+## Decisão operacional anterior — 17/12/2026, após J11W
 
 Esta seção prevalece sobre a ordem operacional histórica enquanto durar a frente gráfica. A última base com funcionamento geral confirmado é J11W; a compilação da J11X foi confirmada após recuperação do atualizador, mas abertura, save e aparência ainda não foram homologados. O [estado operacional J11](J11_STATUS_E_EXECUCAO.md) registra evidências, frentes e critérios de encerramento. Congelar tudo que funciona e foi aprovado, inclusive DEX, HUD, ícones, equipamentos e animações existentes; só reabrir por defeito comprovado, lacuna real, regressão ou autorização explícita. Suspender pequenos retoques sem diferença perceptível. Trabalhar simultaneamente em frentes independentes e consolidar lotes maiores, com um único APK candidato por lote, verificações de integridade e progresso de compilação. Concluir a água como sistema, sem reprocessar o que já atende; priorizar cachoeiras, animações corporais, modelos inéditos, curadoria visual de itens, ambientação viva e efeitos ainda não trabalhados. Expansão territorial, reforma urbana, balanceamento e novos sistemas mecânicos ficam suspensos; decisões anteriores preservadas para retomada expressa. Nenhuma alteração de APK nesta atualização do plano.
 
