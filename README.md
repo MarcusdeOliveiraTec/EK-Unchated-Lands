@@ -1,55 +1,81 @@
 # Exiled Kingdoms: Unchated Lands
 
-Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvimento experimental. Base: Reforged PT-BR REV10.4. A Alpha 0.4 está em evolução local, com revisões territoriais e de interface. Homologação funcional completa pendente. Não há APK publicado.
+**Explore novas terras. Descubra novas histórias. Redescubra um mundo de fantasia.**
 
-## Objetivos
+Unchated Lands é uma expansão comunitária independente de Exiled Kingdoms para Android, baseada no Reforged PT-BR. O projeto reúne curadoria, integração e adaptação de conteúdos, novas regiões e missões, revisão da progressão, aprimoramentos de combate e uma ambientação visual mais viva, mantendo a essência do RPG isométrico.
 
-Expansão territorial, missões, economia, exploração, progressão, ambientação e identidade visual própria, preservando compatibilidade de saves quando comprovada por testes.
+![Status](https://img.shields.io/badge/Status-Alpha%200.4-orange) ![Plataforma](https://img.shields.io/badge/Plataforma-Android-3DDC84) ![Idioma](https://img.shields.io/badge/Idioma-PT--BR-blue)
 
-## Em desenvolvimento — Alpha 0.4 / J12
+[Novidades](#o-que-há-de-novo) · [Downloads](#versão-e-download) · [Desenvolvimento](#em-desenvolvimento) · [Créditos](#créditos-e-direitos)
 
-- J11W: última revisão funcional informada pelo mantenedor; APK compilado e certificado verificado no Termux. Ampliação da água animada em 49 mapas (62.211 células convertidas nesta revisão).
-- J11X: candidata com ampliação aquática em sete famílias e quatro efeitos redesenhados. Após recuperação do empacotamento, compilação confirmada pelo mantenedor. Abertura, save e aparência ainda não homologados.
-- J11Y e J11Z: compilação confirmada pelo mantenedor; anéis J11Z rejeitados visualmente, substituir por modelos prontos externos. Demais testes físicos específicos pendentes.
-- J12A: novos anéis externos, árvores e portais vermelhos; compilação confirmada pelo mantenedor. J12B: compilação confirmada pelo mantenedor (escudo restaurado, névoa e cultivos). J12C: rajadas localizadas na vegetação, compilação confirmada; homologação física pendente. J12D candidata: símbolos arcanos e fontes ambientais animados. Vento visível incluído na pesquisa futura de ambientação.
-- [Pesquisa de dragões para expansão futura](docs/DRAGOES_EXPANSAO_FUTURA.md).
-- [Estado operacional, decisões e frentes de execução J11](docs/J11_STATUS_E_EXECUCAO.md).
-- Preservar as alterações aprovadas de interface, controles, DEX funcional, equipamentos e recursos gráficos; melhorias inéditas de HUD, interface e controles autorizadas. Priorizar melhorias perceptíveis ainda inéditas em lotes maiores, incluindo curadoria visual de itens com alternativas coerentes à função. Expansões, reformas urbanas e balanceamento permanecem suspensos durante esta frente.
-- [Plano diretor vigente e prioridades](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md).
-- [Histórico técnico anterior](docs/J8UI2C7_STATUS.md) e [auditoria territorial](docs/ALPHA_0_4_AUDITORIA.md).
+## O que há de novo
 
-## Compilação anterior — Alpha 0.3
+### Um mundo maior para explorar
+- Reino dos Orcs e sua capital Urk-Daonassar.
+- Expansão da Ilha das Serpentes, com Cidade Velada, Porto de Âmbar, Enseada do Norte, dunas, recifes, ruínas e novos interiores.
+- Deepfrost reconstruída, com moradores, comércio e serviços.
+- Novas rotas, passagens, encontros, masmorras e recompensas regionais.
 
-- [Alpha 0.3: integração ENB e adaptação cultural](docs/ALPHA_0_3.md)
-- [Atualizador cumulativo 0.3](scripts/Atualizar_UNCHATED_ALPHA_0_3.py)
+### Novas histórias e desafios
+Missões com investigação, exploração, escolta, escolhas narrativas e mecanismos. Descubra os mistérios dos Velados, o Observatório das Marés, o Labirinto dos Esquecidos e os Herdeiros da Civilização Perdida. Novos comerciantes, equipamentos e personagens complementam essas regiões.
 
-Compilação, assinatura local, instalação e abertura normal confirmadas pelo mantenedor em 13/12/2026. Alpha 0.3 foi a referência de inicialização funcional naquela etapa; homologação completa pendente. Preservar Alpha 0.2 para recuperação.
+### Progressão e combate
+- Revisão seletiva de experiência, economia e dificuldade, com atenção especial à progressão após o nível 25.
+- Novos consumíveis de recuperação, equipamentos e recompensas para diferentes classes e regiões.
+- Ajustes de habilidades, invocações, pergaminhos e armadilhas elementais.
+- Melhorias na movimentação do jogador e de seus companheiros, especialmente em passagens estreitas.
 
-## Compilação anterior — Alpha 0.2
+### Um cenário mais vivo
+- Águas animadas em cidades, costas, pântanos, planícies e outros biomas, com características visuais próprias.
+- Vegetação que responde a rajadas localizadas de vento, alternando movimento e repouso.
+- Portais, teletransportadores, cultivos e névoa ambiental animados em locais selecionados.
+- Efeitos de combate e magia modernizados: fogo, gelo, eletricidade, cura, auras, projéteis e proteção.
 
-- [Alpha 0.2: recompensas, nome Android e recursos opcionais ENB](docs/ALPHA_0_2.md)
-- [Atualizador cumulativo 0.2](scripts/Atualizar_UNCHATED_ALPHA_0_2.py)
+### Identidade visual renovada
+HUD, controles, ícones de habilidades e itens, consumíveis, anéis, equipamentos e sprites receberam melhorias seletivas, com atenção à legibilidade e à coerência entre as artes. O projeto também inclui revisões de tradução para português brasileiro, mensagens de interface e diário de missões.
 
-Duas compilações locais passaram na validação estática. Variante básica 0.2 instalada e aberta normalmente no Android em 13/12/2026; homologação funcional completa e variante ENB pendentes. Alpha 0.1b permanece disponível como referência de recuperação.
+**[Confira todas as novidades acumuladas da Alpha 0.4](docs/ALPHA_0_4_NOVIDADES.md)**
 
-## Compilação anterior — Alpha 0.1b
+## Versão e download
 
-- [Alpha 0.1b: nova identidade e auditoria ENB integral](docs/ALPHA_0_1b.md)
-- [Atualizador visual 0.1b (requer pacote de artes)](scripts/Atualizar_UNCHATED_ALPHA_0_1b.py)
+| Informação | Situação |
+| --- | --- |
+| Versão do projeto | Alpha 0.4 |
+| Última compilação local confirmada | J12C |
+| Plataforma | Android |
+| Estado | Desenvolvimento experimental |
+| Download público | Ainda não publicado |
 
-## Primeira compilação experimental
+[Acompanhar versões e downloads no GitHub Releases](https://github.com/MarcusdeOliveiraTec/EK-Unchated-Lands/releases)
 
-- [Alpha 0.1: implementação, validação e pendências](docs/ALPHA_0_1.md)
-- [Atualizador local reproduzível](scripts/Atualizar_UNCHATED_ALPHA_0_1.py)
-- [Auditoria inicial ENB](docs/AUDITORIA_ENB.md)
+A revisão J12C foi compilada localmente, com assinatura verificada. A J12D v2 permanece candidata, sem confirmação de compilação. A homologação completa de missões, desempenho, compatibilidade de saves e recursos gráficos permanece em andamento.
 
-## Documentação
+### Antes de instalar
+Faça backup/exportação de seus saves. Não desinstale uma versão com progresso salvo sem ter uma cópia segura. A atualização direta depende da assinatura e do identificador do pacote instalado. Como esta é uma alpha, podem existir problemas de compatibilidade e conteúdo em desenvolvimento.
 
-- [Planejamento, decisões e banco de 21 ideias](docs/PLANEJAMENTO.md)
-- [Diretrizes de desenvolvimento](AGENTS.md)
-- [Roadmap](docs/ROADMAP.md)
-- [Plano diretor de desenvolvimento (ordem vigente)](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md)
+## Em desenvolvimento
+
+As próximas etapas incluem a conclusão das animações aquáticas, cachoeiras e correntezas, moinhos, vento visível por bioma, iluminação, clima, fauna ambiental, animações corporais de combate e curadoria visual de itens. Melhorias inéditas de HUD, interface e controles são permitidas, preservando as anteriores.
+
+Novas expansões territoriais, Thuram, dragões e sistemas adicionais permanecem no planejamento futuro. Não são anunciados como recursos disponíveis nesta revisão.
+
+- [Roadmap do projeto](docs/ROADMAP.md)
+- [Histórico de desenvolvimento](docs/J11_STATUS_E_EXECUCAO.md)
+- [Plano diretor](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md)
+- [Pesquisa de dragões](docs/DRAGOES_EXPANSAO_FUTURA.md)
+- [Relatar um problema ou enviar sugestão](https://github.com/MarcusdeOliveiraTec/EK-Unchated-Lands/issues)
+
+## Histórico e documentação técnica
+
+[Alpha 0.1](docs/ALPHA_0_1.md) · [Alpha 0.1b](docs/ALPHA_0_1b.md) · [Alpha 0.2](docs/ALPHA_0_2.md) · [Alpha 0.3](docs/ALPHA_0_3.md) · [Auditoria Alpha 0.4](docs/ALPHA_0_4_AUDITORIA.md)
+
+[Integração e autoria](docs/DIRETRIZES_INTEGRACAO.md) · [Histórico de interface e balanceamento](docs/J8UI2C7_STATUS.md) · [Planejamento](docs/PLANEJAMENTO.md) · [Diretrizes técnicas](AGENTS.md)
 
 ## Créditos e direitos
 
-Projeto não oficial. Exiled Kingdoms e recursos de terceiros pertencem aos respectivos titulares. Reforged: Rodrigo Alexander. ENB Mod+: integração seletiva de 15 recursos na Alpha 0.3.
+**Curadoria, integração, adaptação e manutenção:** Marcus de Oliveira.
+
+Unchated Lands é um mod comunitário não oficial. Exiled Kingdoms e seus recursos pertencem aos respectivos titulares. Reforged PT-BR, de Rodrigo Alexander, é a base utilizada. Créditos também aos autores dos mods e recursos integrados, incluindo ENB Mod+, Keith333, Mikodrak, Clint Bellanger, Kutejnikov e KDRN. O projeto não reivindica autoria dos conteúdos de terceiros. Veja as [notas completas e referências de autoria](docs/ALPHA_0_4_NOVIDADES.md#créditos). A redistribuição de qualquer pacote completo depende das permissões aplicáveis.
+
+---
+*Um projeto em constante evolução, dedicado a ampliar as possibilidades de exploração e preservar a identidade de Exiled Kingdoms.*
