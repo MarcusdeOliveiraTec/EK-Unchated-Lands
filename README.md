@@ -41,14 +41,14 @@ HUD, controles, ícones de habilidades e itens, consumíveis, anéis, equipament
 | Informação | Situação |
 | --- | --- |
 | Versão do projeto | Alpha 0.4 |
-| Última compilação local confirmada | J12D |
+| Última compilação local confirmada | J12F |
 | Plataforma | Android |
 | Estado | Desenvolvimento experimental |
 | Download público | Ainda não publicado |
 
 [Acompanhar versões e downloads no GitHub Releases](https://github.com/MarcusdeOliveiraTec/EK-Unchated-Lands/releases)
 
-A revisão J12D foi compilada localmente após a correção v2, conforme confirmação do mantenedor. Acrescenta círculos arcanos e fontes ambientais animados. A J12E é candidata em teste, com um piloto de vento visível em três mapas. A homologação completa de missões, desempenho, compatibilidade de saves e recursos gráficos permanece em andamento.
+A revisão J12F foi compilada localmente, conforme confirmação do mantenedor. Inclui o piloto de vento visível em três mapas, brasas ambientais e neve decorativa. A J12G é candidata em teste, com curadoria seletiva de acessórios e correções dos atlas de itens. A homologação completa de missões, desempenho, compatibilidade de saves e recursos gráficos permanece em andamento.
 
 ### Antes de instalar
 Faça backup/exportação de seus saves. Não desinstale uma versão com progresso salvo sem ter uma cópia segura. A atualização direta depende da assinatura e do identificador do pacote instalado. Como esta é uma alpha, podem existir problemas de compatibilidade e conteúdo em desenvolvimento.
