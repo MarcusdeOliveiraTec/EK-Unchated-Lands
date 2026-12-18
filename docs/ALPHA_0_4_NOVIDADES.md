@@ -1,6 +1,6 @@
 # Unchated Lands — Alpha 0.4
-## Notas acumuladas da versão | revisão J12F
-Atualizado em 18/12/2026. A compilação local J12F foi confirmada pelo mantenedor. A homologação de todos os recursos em jogo ainda está em andamento. A J12G é candidata e não integra estas notas de distribuição. O texto descreve implementações acumuladas registradas no desenvolvimento, não uma garantia de funcionamento de cada recurso em todos os aparelhos.
+## Notas acumuladas da versão | revisão J12H
+Atualizado em 18/12/2026. A compilação local J12H foi confirmada pelo mantenedor. A homologação de todos os recursos em jogo ainda está em andamento. A J12I é candidata e não integra estas notas de distribuição. O texto descreve implementações acumuladas registradas no desenvolvimento, não uma garantia de funcionamento de cada recurso em todos os aparelhos.
 
 ## Mundo e exploração
 - Expansão do Reino dos Orcs, com capital Urk-Daonassar, conexões regionais e conteúdo de exploração.
@@ -33,6 +33,7 @@ Novas cadeias e experiências de investigação, resgate, exploração, decisõe
 - Revisões de HUD, barras, joystick, menus, ícones de atributos, habilidades, resistências e consumíveis.
 - Ícones de poções avançadas e pergaminhos diferenciados por função; revisão de ingredientes, acessórios e itens especiais.
 - 26 registros de anéis revisados com 11 artes prontas externas, substituindo a composição rejeitada na J11Z; 16 sinetes compartilham um modelo.
+- J12G: curadoria de 19 registros de acessórios e documentos e correções de referências gráficas de cogumelo e cabeças de urso.
 - Revisões seletivas de sprites de humanoides, criaturas, armas, vestuário e armaduras, sem prometer novas sequências corporais de combate.
 - Revisão de mensagens, localização PT-BR e avisos indevidos de contratos temporários.
 
@@ -43,10 +44,11 @@ Novas cadeias e experiências de investigação, resgate, exploração, decisõe
 - Névoa animada em trecho dos esgotos e quatro variedades de cultivos com movimento.
 - J12D: 34 círculos e selos mágicos e seis fontes de líquido vermelho animados em 20 mapas.
 - J12E/J12F: piloto de vento visível com 105 pontos decorativos em três mapas, 83 pontos de brasas e 37 de neve em nove mapas. São animações periódicas, não um sistema climático dinâmico.
+- J12H: animações de 2.123 tochas e 929 braseiros em 171 mapas, com propriedades de iluminação originais preservadas; não constitui iluminação dinâmica.
 - As contagens referem-se aos registros técnicos das revisões; não constituem medição independente da renderização de todo o mundo.
 
 ## Ainda em desenvolvimento (não faz parte das promessas desta versão)
-Cachoeiras e correntezas, cobertura aquática final, moinhos, vento visível com partículas por bioma, iluminação e clima ampliados, fauna ambiental, novas animações corporais, curadoria de itens e melhorias inéditas da interface. Expansões futuras de Thuram, ilhas e dragões, e novos sistemas, permanecem no planejamento. J12G (curadoria de acessórios e documentos e correção de referências do inventário) aguarda compilação e validação física.
+Cachoeiras e correntezas, cobertura aquática final, moinhos, vento visível com partículas por bioma, iluminação e clima ampliados, fauna ambiental, novas animações corporais, curadoria de itens e melhorias inéditas da interface. Expansões futuras de Thuram, ilhas e dragões, e novos sistemas, permanecem no planejamento. J12I (referências visuais de criaturas e NPCs) aguarda compilação e validação física.
 
 ## Instalação e relatos
 Android. Antes de atualizar, exporte e guarde seus saves. A atualização sobre uma instalação existente depende da identidade do pacote e da assinatura; não desinstale uma versão que contenha seu progresso sem backup. Compatibilidade integral de saves e dispositivos ainda não garantida. Em caso de problema, informe revisão, versão do Android, região, missão e passos para reproduzir; não publique saves, chaves ou informações pessoais.
