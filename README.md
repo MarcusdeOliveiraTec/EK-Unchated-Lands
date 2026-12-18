@@ -41,14 +41,14 @@ HUD, controles, ícones de habilidades e itens, consumíveis, anéis, equipament
 | Informação | Situação |
 | --- | --- |
 | Versão do projeto | Alpha 0.4 |
-| Última compilação local confirmada | J12H |
+| Última compilação local confirmada | J12I |
 | Plataforma | Android |
 | Estado | Desenvolvimento experimental |
 | Download público | Ainda não publicado |
 
 [Acompanhar versões e downloads no GitHub Releases](https://github.com/MarcusdeOliveiraTec/EK-Unchated-Lands/releases)
 
-A revisão J12H foi compilada localmente, conforme confirmação do mantenedor. Inclui a curadoria de itens da J12G e animações de tochas e braseiros em 171 mapas. A J12I é candidata em teste, com referências visuais distintas para criaturas e NPCs. A homologação completa de missões, desempenho, compatibilidade de saves e recursos gráficos permanece em andamento.
+A revisão J12I foi compilada localmente, conforme confirmação do mantenedor. Inclui a diferenciação visual de criaturas e NPCs, além das melhorias acumuladas. A J12J é candidata em teste, com um novo sprite para o lobo de fogo, referências visuais de outras criaturas e ilustrações de ajuda atualizadas. A homologação completa de missões, desempenho, compatibilidade de saves e recursos gráficos permanece em andamento.
 
 ### Antes de instalar
 Faça backup/exportação de seus saves. Não desinstale uma versão com progresso salvo sem ter uma cópia segura. A atualização direta depende da assinatura e do identificador do pacote instalado. Como esta é uma alpha, podem existir problemas de compatibilidade e conteúdo em desenvolvimento.
