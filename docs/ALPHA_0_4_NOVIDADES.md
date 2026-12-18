@@ -1,6 +1,6 @@
 # Unchated Lands — Alpha 0.4
-## Notas acumuladas da versão | revisão J12C
-Atualizado em 18/12/2026. A compilação local J12C está confirmada, com verificação do certificado e preservação do DEX. A homologação de todos os recursos em jogo ainda está em andamento. J12D v2 não faz parte destas notas de distribuição: sua compilação não foi confirmada. O texto descreve implementações acumuladas registradas no desenvolvimento, não uma garantia de funcionamento de cada recurso em todos os aparelhos.
+## Notas acumuladas da versão | revisão J12D
+Atualizado em 18/12/2026. A compilação local J12D v2 foi confirmada pelo mantenedor. A homologação de todos os recursos em jogo ainda está em andamento. A J12E é candidata e não integra estas notas de distribuição. O texto descreve implementações acumuladas registradas no desenvolvimento, não uma garantia de funcionamento de cada recurso em todos os aparelhos.
 
 ## Mundo e exploração
 - Expansão do Reino dos Orcs, com capital Urk-Daonassar, conexões regionais e conteúdo de exploração.
@@ -41,10 +41,11 @@ Novas cadeias e experiências de investigação, resgate, exploração, decisõe
 - Animações de portais azuis e vermelhos e de 23 plataformas de teletransporte (21 mapas na J11Y).
 - Rajadas localizadas na vegetação: 11.521 células de árvores externas em 73 mapas usam fases espaciais; 96 células internas permanecem estáticas. O ciclo periódico de 14 segundos alterna movimento e repouso. Não é um sistema físico de clima dinâmico.
 - Névoa animada em trecho dos esgotos e quatro variedades de cultivos com movimento.
+- J12D: 34 círculos e selos mágicos e seis fontes de líquido vermelho animados em 20 mapas.
 - As contagens referem-se aos registros técnicos das revisões; não constituem medição independente da renderização de todo o mundo.
 
 ## Ainda em desenvolvimento (não faz parte das promessas desta versão)
-Cachoeiras e correntezas, cobertura aquática final, moinhos, vento visível com partículas por bioma, iluminação e clima ampliados, fauna ambiental, novas animações corporais, curadoria de itens e melhorias inéditas da interface. Expansões futuras de Thuram, ilhas e dragões, e novos sistemas, permanecem no planejamento. J12D v2 (círculos arcanos e fontes adicionais) aguarda compilação confirmada.
+Cachoeiras e correntezas, cobertura aquática final, moinhos, vento visível com partículas por bioma, iluminação e clima ampliados, fauna ambiental, novas animações corporais, curadoria de itens e melhorias inéditas da interface. Expansões futuras de Thuram, ilhas e dragões, e novos sistemas, permanecem no planejamento. J12E (piloto de vento visível em três mapas) aguarda compilação e validação física.
 
 ## Instalação e relatos
 Android. Antes de atualizar, exporte e guarde seus saves. A atualização sobre uma instalação existente depende da identidade do pacote e da assinatura; não desinstale uma versão que contenha seu progresso sem backup. Compatibilidade integral de saves e dispositivos ainda não garantida. Em caso de problema, informe revisão, versão do Android, região, missão e passos para reproduzir; não publique saves, chaves ou informações pessoais.
