@@ -6,15 +6,14 @@ Projeto comunitário independente de expansão de Exiled Kingdoms, em desenvolvi
 
 Expansão territorial, missões, economia, exploração, progressão, ambientação e identidade visual própria, preservando compatibilidade de saves quando comprovada por testes.
 
-## Em desenvolvimento — Alpha 0.4 / J8UI2
+## Em desenvolvimento — Alpha 0.4 / J11
 
-- C6E2: base funcional e visual aprovada pelo mantenedor; C6E com VerifyError descartada.
-- C7: ajuste proporcional de vida/mana; C7A (duas poções menores) aprovada pelo mantenedor após correção do comando de abertura. C7B: candidata local com 12 ícones de resistência e utilidade; homologação Android pendente. Auditoria de consumíveis e itens gerais em paralelo, sem equipamentos ou mudanças no HUD aprovado.
-- [Estado C6E2/C7, escopo e gestão](docs/J8UI2C7_STATUS.md)
-- [Plano diretor vigente e prioridades](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md)
-- [Auditoria territorial e de encontros](docs/ALPHA_0_4_AUDITORIA.md)
-- Próxima frente após as correções: J9 marítima, acessibilidade integral da Ilha das Serpentes e ilhotas; depois Thuram, ambientação viva e estudos de identidade própria conforme plano diretor.
-- Desenvolvimento experimental também como aprendizado para Abandoned Kingdoms, sem copiar os recursos ou o código de EK para o futuro jogo.
+- J11W: última revisão funcional informada pelo mantenedor; APK compilado e certificado verificado no Termux. Ampliação da água animada em 49 mapas (62.211 células convertidas nesta revisão).
+- J11X: candidata com ampliação aquática em sete famílias e quatro efeitos redesenhados. Execução do atualizador interrompida/sem conclusão confirmada; recuperação de empacotamento preparada sem mudar os recursos. Não é versão homologada.
+- [Estado operacional, decisões e frentes de execução J11](docs/J11_STATUS_E_EXECUCAO.md).
+- Congelar interface, DEX funcional, equipamentos e recursos gráficos aprovados. Priorizar melhorias perceptíveis ainda inéditas em lotes maiores. Expansões, reformas urbanas e balanceamento permanecem suspensos durante esta frente.
+- [Plano diretor vigente e prioridades](docs/PLANO_DIRETOR_DESENVOLVIMENTO.md).
+- [Histórico técnico anterior](docs/J8UI2C7_STATUS.md) e [auditoria territorial](docs/ALPHA_0_4_AUDITORIA.md).
 
 ## Compilação anterior — Alpha 0.3
 
