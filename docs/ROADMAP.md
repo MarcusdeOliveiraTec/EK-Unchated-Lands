@@ -3,7 +3,7 @@
 Atualização: 17/12/2026. Referência operacional: [Estado J11 e frentes de execução](J11_STATUS_E_EXECUCAO.md). Decisões anteriores: [Plano diretor](PLANO_DIRETOR_DESENVOLVIMENTO.md).
 
 ## Ordem vigente
-1. J12H é a última compilação confirmada pelo mantenedor. J12I candidata: identidade visual seletiva de criaturas e NPCs. Homologar abertura, save, tochas, colisões, inventário e modelos. A coleta atual continua necessária para interface e animações corporais.
+1. J12I é a última compilação confirmada pelo mantenedor; coleta real recebida. J12J candidata: lobo de fogo, outras criaturas e três ilustrações de ajuda. Homologar abertura, save, sprites, interface e recursos anteriores. Aproveitar a coleta já recebida nas demais frentes.
 2. Validar cobertura aquática e concluir lacunas reais, incluindo cachoeiras/correntezas quando tecnicamente viáveis. Congelar o aprovado.
 3. Lotes maiores em paralelo: animações corporais, modelos distintos de criaturas/equipamentos, curadoria visual de itens com alternativas coerentes à função, vegetação e ambientação viva, efeitos ainda inéditos. Vegetação deve responder a rajadas localizadas, sem balanço permanente e simultâneo. Pesquisar vento visível com folhas, poeira e partículas sutis sincronizadas com as rajadas, piloto antes de ampliar; não alterar ordem das demais frentes. HUD, interface e controles autorizados para melhorias inéditas, sem desfazer alterações anteriores. Exigir diferenças visíveis e testes.
 4. Encerrar frente gráfica com regressão e documentação; preservar as alterações aprovadas de HUD, controles, DEX e artes, salvo defeito comprovado ou autorização explícita.
