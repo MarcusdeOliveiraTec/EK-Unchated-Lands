@@ -41,23 +41,34 @@ HUD, controles, ícones de habilidades e itens, consumíveis, anéis, equipament
 | Informação | Situação |
 | --- | --- |
 | Versão do projeto | Alpha 0.4 |
-| Última compilação local confirmada | J12L |
+| Última compilação local confirmada | J14C (atualizador R2) |
 | Plataforma | Android |
 | Estado | Desenvolvimento experimental |
 | Download público | Ainda não publicado |
 
 [Acompanhar versões e downloads no GitHub Releases](https://github.com/MarcusdeOliveiraTec/EK-Unchated-Lands/releases)
 
-A revisão J12L funciona conforme confirmação do mantenedor. Inclui as melhorias acumuladas, a identidade visual do lobo de fogo sem chamas sobrepostas e a reconstrução localizada da água da Floresta Sagar Noroeste. A homologação visual específica da água e dos demais recursos continua em andamento.
+A revisão J14C foi compilada, assinada e verificada em 19/12/2026 com o atualizador R2. O relatório confirma 9.508 recursos preservados, três tabelas modificadas e o DEX intacto em relação à J14B. A execução da J14C no Android e a validação específica das novas mecânicas ainda estão pendentes.
+
+### Atualizações recentes da Alpha 0.4
+
+- **Balanceamento:** 95 registros de criaturas ajustados acumuladamente, incluindo 13 nesta revisão, preservando imunidades temáticas e vulnerabilidades.
+- **Pergaminhos do Acaso, Caos e Destino:** implementação parcial de recompensas, maldições de espírito e morte, emboscadas e teleporte. A distribuição final e os testes em jogo continuam em desenvolvimento.
+- **Fúria do Mundo:** intensidade escalonada de +1, +2 e +3 níveis, com 222 registros potencialmente elegíveis; cobertura e funcionamento efetivo ainda em validação.
+- **Drops exclusivos:** 343 registros de criaturas migrados para o sistema de sorteio exclusivo; probabilidades efetivas em jogo ainda em validação.
+- **Localização:** novas correções de nomes de criaturas em português brasileiro.
+- **Ambientação:** preservação das águas aprovadas e continuidade da revisão visual, sem novas alterações de HUD nesta etapa.
+
+O APK de desenvolvimento não está disponível publicamente. A compilação confirmada não equivale à homologação de todas as mecânicas.
 
 ### Antes de instalar
 Faça backup/exportação de seus saves. Não desinstale uma versão com progresso salvo sem ter uma cópia segura. A atualização direta depende da assinatura e do identificador do pacote instalado. Como esta é uma alpha, podem existir problemas de compatibilidade e conteúdo em desenvolvimento.
 
 ## Em desenvolvimento
 
-As próximas etapas incluem a conclusão das animações aquáticas, cachoeiras e correntezas, moinhos, vento visível por bioma, iluminação, clima, fauna ambiental, animações corporais de combate e curadoria visual de itens. Melhorias inéditas de HUD, interface e controles são permitidas, preservando as anteriores.
+As próximas etapas incluem a conclusão das animações aquáticas, cachoeiras e correntezas, moinhos, vento visível por bioma, iluminação, clima, fauna ambiental, animações corporais de combate e curadoria visual de itens. O HUD permanece preservado nesta etapa. Também estão pendentes as recompensas proporcionais da Fúria, os benefícios temporários de ouro e qualidade dos drops, equipamentos dinâmicos, emboscadas e teleporte definitivos, maldições completas e o easter egg da galinha.
 
-Novas expansões territoriais, Thuram, dragões e sistemas adicionais permanecem no planejamento futuro. Não são anunciados como recursos disponíveis nesta revisão.
+A expansão territorial está temporariamente suspensa para priorizar o balanceamento, as mecânicas e a revisão gráfica. Thuram, dragões e sistemas adicionais permanecem no planejamento futuro. Não são anunciados como recursos disponíveis nesta revisão.
 
 - [Roadmap do projeto](docs/ROADMAP.md)
 - [Histórico de desenvolvimento](docs/J11_STATUS_E_EXECUCAO.md)
