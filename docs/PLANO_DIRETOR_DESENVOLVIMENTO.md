@@ -134,3 +134,23 @@ Mantenedor confirmou execução bem-sucedida do organizador v2 e determinou mant
 
 ### Pesquisa de expansão dracônica — 17/12/2026
 Por solicitação do mantenedor, manter no backlog futuro a exploração de dragões, habitats, variantes, narrativa e recompensas temáticas. [Inventário e direção de pesquisa](DRAGOES_EXPANSAO_FUTURA.md). Não iniciar a expansão até encerrar a frente gráfica e obter autorização. Anéis J11Z rejeitados visualmente: selecionar modelos prontos externos, autorizados e legíveis; não repetir composições de aros/gemas. Compilação J11Z confirmada, teste físico integral pendente. Quando o mantenedor citar Linear neste projeto, entender GitHub.
+
+
+## Ordem operacional vigente — 19/12/2026 (J13D funcional, J13E candidata)
+
+Decisão do mantenedor: a auditoria integral da água prevalece sobre as outras frentes até corrigir os defeitos demonstrados; o Pergaminho do Acaso recebe correção pontual paralela. Não descartar as demais ideias por falta de registro. A partir de cada entrega, registrar revisão, mudanças reais, hashes, base, estado de testes, rollback e pendências no GitHub; a confirmação física deve ser registrada separadamente. Este plano é a fila de trabalho; o [estado operacional](J11_STATUS_E_EXECUCAO.md) é o diário de implementação. Não publicar APK, DEX, assets proprietários, saves ou chaves no repositório público.
+
+| Ordem operacional | Frente | Situação e próximo critério |
+|---|---|---|
+| 1 | P0 estabilidade, save, controle, travessia | J13D funcional informada; J13E ainda candidata. Não avançar sobre regressão crítica. |
+| 2 | Água: rios, lagos, costa, pântanos, espuma, correntezas, reflexos e cachoeiras | Auditoria J13D mundial concluída estaticamente; corrigir famílias incompatíveis por evidência, validar J13E D11/E11/D12; cachoeiras e espuma pilotos prévios P7 não equivalem a cobertura mundial. |
+| 3 | Vento e vegetação animada | Pilotos já existentes (referência real ul_j12e_wind.tsx em D11/E11, folhas ul_j12a_leaf), verificar cobertura, continuidade e desempenho; não repetir animações aprovadas. |
+| 4 | Animações corporais e combate | J13D piloto de morcego; teste de voo/ataque específico pendente; humanos, equipamento e camadas sincronizadas, movimentos realmente distintos ainda pendentes. |
+| 5 | Ambientação viva | Fauna, aves, peixes, animais, moinhos de vento/água, clima, iluminação dinâmica e efeitos inéditos; triagem por perspectiva, escala, licença, desempenho. Não substituir arte aprovada. |
+| 6 | Entrada do jogo e transições de menus | Pilotos anteriores de splash/menu e carregamento preservados, animação de entrada e transições ainda não homologadas; não alterar logo/HUD/controles aprovados. |
+| 7 | Modelos e curadoria visual de itens/NPCs/criaturas | Armas, escudos, armaduras, consumíveis, anéis externos autorizados, diferenciar famílias; preservar itens e efeitos aprovados, sem IA para arte de itens. |
+| Complemento autorizado | Encontros e recompensas, pergaminho, prata para magos | J12X/Y/Z e J13C2 incorporaram mudanças pontuais; J13E candidata para Acaso; validar drops, escolhas, recompensa única, variedade, encontros de caravanas, emboscadas, sobreviventes, acampamentos e caçadas sem empilhar spawns. |
+| Suspenso | Expansões, cidades, Thuram, ilhas, novos sistemas e balanceamento geral | Preservar planos históricos; retomar somente por autorização após prioridade atual. Retaliação de galinhas permanece ideia futura. |
+| Descartado | Tremor de câmera | Decisão explícita do mantenedor; não implementar. Vibração de evolução e partículas J13A/B preservadas; eficácia física ainda pendente. |
+
+Não interpretar a ordem da tabela como autorização para reabrir recursos aprovados. Novas descobertas entram no backlog com situação explícita e evidências; só mudar prioridade por decisão do mantenedor ou regressão crítica. Agrupar correções independentes quando seguro. Não confundir auditoria, compilação, funcionamento geral e homologação específica.
