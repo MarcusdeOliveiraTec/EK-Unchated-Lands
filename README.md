@@ -4,9 +4,17 @@
 
 Unchated Lands é uma expansão comunitária independente de Exiled Kingdoms para Android, baseada no Reforged PT-BR. O projeto reúne curadoria, integração e adaptação de conteúdos, novas regiões e missões, revisão da progressão, aprimoramentos de combate e uma ambientação visual mais viva, mantendo a essência do RPG isométrico.
 
-![Status](https://img.shields.io/badge/Status-Alpha%200.4-orange) ![Plataforma](https://img.shields.io/badge/Plataforma-Android-3DDC84) ![Idioma](https://img.shields.io/badge/Idioma-PT--BR-blue)
+![Status](https://img.shields.io/badge/Status-Alpha%200.4.1-orange) ![Plataforma](https://img.shields.io/badge/Plataforma-Android-3DDC84) ![Idioma](https://img.shields.io/badge/Idioma-PT--BR-blue)
 
-[Novidades](#o-que-há-de-novo) · [Downloads](#versão-e-download) · [Desenvolvimento](#em-desenvolvimento) · [Créditos](#créditos-e-direitos)
+[Novidades](#o-que-há-de-novo) · [Downloads](#download-para-android) · [Desenvolvimento](#em-desenvolvimento) · [Créditos](#créditos-e-direitos)
+
+## Download para Android
+
+**Alpha 0.4.1 — primeira versão pública planejada**
+
+[![Downloads](https://img.shields.io/badge/GitHub-Releases-2ea44f?style=for-the-badge&logo=github)](https://github.com/MarcusdeOliveiraTec/EK-Unchated-Lands/releases)
+
+O APK está preparado e assinado. A disponibilização do arquivo na área de Releases ainda está pendente. Trata-se de uma versão alpha, sujeita a erros e mudanças.
 
 ## O que há de novo
 
@@ -40,17 +48,17 @@ HUD, controles, ícones de habilidades e itens, consumíveis, anéis, equipament
 
 | Informação | Situação |
 | --- | --- |
-| Versão do projeto | Alpha 0.4 |
-| Última compilação local confirmada | J14C (atualizador R2) |
+| Versão | Alpha 0.4.1 |
+| Tipo de lançamento | Pré-lançamento experimental |
 | Plataforma | Android |
 | Estado | Desenvolvimento experimental |
-| Download público | Ainda não publicado |
+| Download público | Pendente de publicação na área de Releases |
 
 [Acompanhar versões e downloads no GitHub Releases](https://github.com/MarcusdeOliveiraTec/EK-Unchated-Lands/releases)
 
-A revisão J14C foi compilada, assinada e verificada em 19/12/2026 com o atualizador R2. O relatório confirma 9.508 recursos preservados, três tabelas modificadas e o DEX intacto em relação à J14B. A execução da J14C no Android e a validação específica das novas mecânicas ainda estão pendentes.
+A Alpha 0.4.1 foi compilada e assinada em 19/12/2026. A validação desta compilação em dispositivos Android e os testes específicos das novas mecânicas ainda estão pendentes.
 
-### Atualizações recentes da Alpha 0.4
+### Atualizações recentes da Alpha 0.4.1
 
 - **Balanceamento:** 95 registros de criaturas ajustados acumuladamente, incluindo 13 nesta revisão, preservando imunidades temáticas e vulnerabilidades.
 - **Pergaminhos do Acaso, Caos e Destino:** implementação parcial de recompensas, maldições de espírito e morte, emboscadas e teleporte. A distribuição final e os testes em jogo continuam em desenvolvimento.
@@ -59,10 +67,10 @@ A revisão J14C foi compilada, assinada e verificada em 19/12/2026 com o atualiz
 - **Localização:** novas correções de nomes de criaturas em português brasileiro.
 - **Ambientação:** preservação das águas aprovadas e continuidade da revisão visual, sem novas alterações de HUD nesta etapa.
 
-O APK de desenvolvimento não está disponível publicamente. A compilação confirmada não equivale à homologação de todas as mecânicas.
+O download será disponibilizado na área de Releases após a publicação do APK. A compilação confirmada não equivale à homologação de todas as mecânicas.
 
 ### Antes de instalar
-Faça backup/exportação de seus saves. Não desinstale uma versão com progresso salvo sem ter uma cópia segura. A atualização direta depende da assinatura e do identificador do pacote instalado. Como esta é uma alpha, podem existir problemas de compatibilidade e conteúdo em desenvolvimento.
+O projeto é destinado ao Android. Ao instalar um APK externo, permita temporariamente a instalação pela fonte utilizada. Faça backup/exportação de seus saves. Não desinstale uma versão com progresso salvo sem ter uma cópia segura. A atualização direta depende da assinatura e do identificador do pacote instalado. Como esta é uma alpha, podem existir problemas de compatibilidade e conteúdo em desenvolvimento.
 
 ## Em desenvolvimento
 
